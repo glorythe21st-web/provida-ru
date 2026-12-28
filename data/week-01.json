@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 1,
+  "week": 1,
+  "title": "Cyrillic & Stress Rules",
+  "goal": "Read stressed Russian text comfortably and recognize core academic cognates.",
+  "cyrillic": [
+    {
+      "id": "cyr-01",
+      "upper": "Р",
+      "lower": "р",
+      "group": "false_friend",
+      "ipa": "/r/",
+      "soundHint": "Rolled 'r' (looks like English P)",
+      "examples": [
+        { "plain": "работа", "stressed": "рабо́та", "en": "work" },
+        { "plain": "результат", "stressed": "результа́т", "en": "result" }
+      ]
+    },
+    {
+      "id": "cyr-02",
+      "upper": "В",
+      "lower": "в",
+      "group": "false_friend",
+      "ipa": "/v/",
+      "soundHint": "'v' as in voice (looks like English B)",
+      "examples": [
+        { "plain": "вопрос", "stressed": "вопро́с", "en": "question" },
+        { "plain": "ответ", "stressed": "отве́т", "en": "answer" }
+      ]
+    },
+    {
+      "id": "cyr-03",
+      "upper": "Н",
+      "lower": "н",
+      "group": "false_friend",
+      "ipa": "/n/",
+      "soundHint": "'n' as in note (looks like English H)",
+      "examples": [
+        { "plain": "книга", "stressed": "кни́га", "en": "book" },
+        { "plain": "понятно", "stressed": "поня́тно", "en": "clear / understood" }
+      ]
+    },
+    {
+      "id": "cyr-04",
+      "upper": "С",
+      "lower": "с",
+      "group": "false_friend",
+      "ipa": "/s/",
+      "soundHint": "'s' as in science (looks like English C)",
+      "examples": [
+        { "plain": "студент", "stressed": "студе́нт", "en": "student" },
+        { "plain": "система", "stressed": "систе́ма", "en": "system" }
+      ]
+    },
+    {
+      "id": "cyr-05",
+      "upper": "У",
+      "lower": "у",
+      "group": "false_friend",
+      "ipa": "/u/",
+      "soundHint": "'oo' as in boot (looks like English Y)",
+      "examples": [
+        { "plain": "университет", "stressed": "университе́т", "en": "university" },
+        { "plain": "группа", "stressed": "гру́ппа", "en": "group" }
+      ]
+    },
+    {
+      "id": "cyr-06",
+      "upper": "Х",
+      "lower": "х",
+      "group": "false_friend",
+      "ipa": "/x/",
+      "soundHint": "Soft throaty 'kh' like 'h' in huge (looks like English X)",
+      "examples": [
+        { "plain": "химия", "stressed": "хи́мия", "en": "chemistry" },
+        { "plain": "хорошо", "stressed": "хорошо́", "en": "good / well" }
+      ]
+    },
+    {
+      "id": "cyr-07",
+      "upper": "Б",
+      "lower": "б",
+      "group": "unique",
+      "ipa": "/b/",
+      "soundHint": "'b' as in biology",
+      "examples": [
+        { "plain": "биология", "stressed": "биоло́гия", "en": "biology" },
+        { "plain": "библиотека", "stressed": "библиоте́ка", "en": "library" }
+      ]
+    },
+    {
+      "id": "cyr-08",
+      "upper": "Г",
+      "lower": "г",
+      "group": "unique",
+      "ipa": "/ɡ/",
+      "soundHint": "Hard 'g' as in go",
+      "examples": [
+        { "plain": "группа", "stressed": "гру́ппа", "en": "group" },
+        { "plain": "книга", "stressed": "кни́га", "en": "book" }
+      ]
+    },
+    {
+      "id": "cyr-09",
+      "upper": "Д",
+      "lower": "д",
+      "group": "unique",
+      "ipa": "/d/",
+      "soundHint": "'d' as in doctor",
+      "examples": [
+        { "plain": "доктор", "stressed": "до́ктор", "en": "doctor" },
+        { "plain": "документ", "stressed": "докуме́нт", "en": "document" }
+      ]
+    },
+    {
+      "id": "cyr-10",
+      "upper": "П",
+      "lower": "п",
+      "group": "unique",
+      "ipa": "/p/",
+      "soundHint": "'p' as in professor",
+      "examples": [
+        { "plain": "профессор", "stressed": "профе́ссор", "en": "professor" },
+        { "plain": "проект", "stressed": "прое́кт", "en": "project" }
+      ]
+    },
+    {
+      "id": "cyr-11",
+      "upper": "Л",
+      "lower": "л",
+      "group": "unique",
+      "ipa": "/l/",
+      "soundHint": "'l' as in lecture",
+      "examples": [
+        { "plain": "лекция", "stressed": "ле́кция", "en": "lecture" },
+        { "plain": "лаборатория", "stressed": "лаборато́рия", "en": "laboratory" }
+      ]
+    },
+    {
+      "id": "cyr-12",
+      "upper": "Ф",
+      "lower": "ф",
+      "group": "unique",
+      "ipa": "/f/",
+      "soundHint": "'f' as in faculty",
+      "examples": [
+        { "plain": "факультет", "stressed": "факульте́т", "en": "faculty" },
+        { "plain": "информация", "stressed": "информа́ция", "en": "information" }
+      ]
+    },
+    {
+      "id": "cyr-13",
+      "upper": "Ж",
+      "lower": "ж",
+      "group": "unique",
+      "ipa": "/ʐ/",
+      "soundHint": "'zh' like the 's' in measure",
+      "examples": [
+        { "plain": "пожалуйста", "stressed": "пожа́луйста", "en": "please / you are welcome" },
+        { "plain": "можно", "stressed": "мо́жно", "en": "may I / it is allowed" }
+      ]
+    },
+    {
+      "id": "cyr-14",
+      "upper": "Я",
+      "lower": "я",
+      "group": "vowel_pair",
+      "ipa": "/ja/",
+      "soundHint": "'ya' as in yard",
+      "examples": [
+        { "plain": "лекция", "stressed": "ле́кция", "en": "lecture" },
+        { "plain": "биология", "stressed": "биоло́гия", "en": "biology" }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w01-v001",
+      "plain": "университет",
+      "stressed": "университе́т",
+      "en": "university",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Stress falls on the last syllable.",
+      "example": { "plain": "Это университет.", "stressed": "Э́то университе́т.", "en": "This is a university." }
+    },
+    {
+      "id": "w01-v002",
+      "plain": "студент",
+      "stressed": "студе́нт",
+      "en": "student (male)",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Ends in a consonant, so it is masculine.",
+      "example": { "plain": "Я студент.", "stressed": "Я студе́нт.", "en": "I am a student." }
+    },
+    {
+      "id": "w01-v003",
+      "plain": "студентка",
+      "stressed": "студе́нтка",
+      "en": "student (female)",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Ends in -а, so it is feminine.",
+      "example": { "plain": "Она студентка.", "stressed": "Она́ студе́нтка.", "en": "She is a student." }
+    },
+    {
+      "id": "w01-v004",
+      "plain": "лекция",
+      "stressed": "ле́кция",
+      "en": "lecture",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Nouns ending in -ия are feminine.",
+      "example": { "plain": "Это лекция.", "stressed": "Э́то ле́кция.", "en": "This is a lecture." }
+    },
+    {
+      "id": "w01-v005",
+      "plain": "книга",
+      "stressed": "кни́га",
+      "en": "book",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic"],
+      "notes": "Very common classroom noun.",
+      "example": { "plain": "Вот книга.", "stressed": "Вот кни́га.", "en": "Here is the book." }
+    },
+    {
+      "id": "w01-v006",
+      "plain": "библиотека",
+      "stressed": "библиоте́ка",
+      "en": "library",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Stress sits on the -те- syllable.",
+      "example": { "plain": "Где библиотека?", "stressed": "Где библиоте́ка?", "en": "Where is the library?" }
+    },
+    {
+      "id": "w01-v007",
+      "plain": "факультет",
+      "stressed": "факульте́т",
+      "en": "faculty / department",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "The soft sign (ь) softens the letter л before т.",
+      "example": { "plain": "Это наш факультет.", "stressed": "Э́то наш факульте́т.", "en": "This is our faculty." }
+    },
+    {
+      "id": "w01-v008",
+      "plain": "профессор",
+      "stressed": "профе́ссор",
+      "en": "professor",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Unstressed 'о' sounds closer to 'а'.",
+      "example": { "plain": "Это профессор.", "stressed": "Э́то профе́ссор.", "en": "This is the professor." }
+    },
+    {
+      "id": "w01-v009",
+      "plain": "доктор",
+      "stressed": "до́ктор",
+      "en": "doctor",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "health", "cognate"],
+      "notes": "First 'о' is stressed; second 'о' reduces toward 'а'.",
+      "example": { "plain": "Он доктор.", "stressed": "Он до́ктор.", "en": "He is a doctor." }
+    },
+    {
+      "id": "w01-v010",
+      "plain": "медицина",
+      "stressed": "медици́на",
+      "en": "medicine (field)",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "health", "cognate"],
+      "notes": "The letter ц is always pronounced hard.",
+      "example": { "plain": "Это медицина.", "stressed": "Э́то медици́на.", "en": "This is medicine." }
+    },
+    {
+      "id": "w01-v011",
+      "plain": "биология",
+      "stressed": "биоло́гия",
+      "en": "biology",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "science", "cognate"],
+      "notes": "Stress falls on -ло-.",
+      "example": { "plain": "Мне нравится биология.", "stressed": "Мне нра́вится биоло́гия.", "en": "I like biology." }
+    },
+    {
+      "id": "w01-v012",
+      "plain": "химия",
+      "stressed": "хи́мия",
+      "en": "chemistry",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "science", "cognate"],
+      "notes": "Watch the false friend Х (/x/).",
+      "example": { "plain": "Сейчас химия.", "stressed": "Сейча́с хи́мия.", "en": "Chemistry is right now." }
+    },
+    {
+      "id": "w01-v013",
+      "plain": "лаборатория",
+      "stressed": "лаборато́рия",
+      "en": "laboratory",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "science", "cognate"],
+      "notes": "Stress sits on -то-.",
+      "example": { "plain": "Где лаборатория?", "stressed": "Где лаборато́рия?", "en": "Where is the laboratory?" }
+    },
+    {
+      "id": "w01-v014",
+      "plain": "анализ",
+      "stressed": "ана́лиз",
+      "en": "analysis / test",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "science", "cognate"],
+      "notes": "Used in both research and clinical lab tests.",
+      "example": { "plain": "Вот анализ.", "stressed": "Вот ана́лиз.", "en": "Here is the analysis." }
+    },
+    {
+      "id": "w01-v015",
+      "plain": "результат",
+      "stressed": "результа́т",
+      "en": "result",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Soft sign (ь) follows л.",
+      "example": { "plain": "Это хороший результат.", "stressed": "Э́то хоро́ший результа́т.", "en": "This is a good result." }
+    },
+    {
+      "id": "w01-v016",
+      "plain": "документ",
+      "stressed": "докуме́нт",
+      "en": "document",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Plural is докуме́нты.",
+      "example": { "plain": "Где документ?", "stressed": "Где докуме́нт?", "en": "Where is the document?" }
+    },
+    {
+      "id": "w01-v017",
+      "plain": "проблема",
+      "stressed": "пробле́ма",
+      "en": "problem",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Stress on -бле-.",
+      "example": { "plain": "Это не проблема.", "stressed": "Э́то не пробле́ма.", "en": "That is not a problem." }
+    },
+    {
+      "id": "w01-v018",
+      "plain": "система",
+      "stressed": "систе́ма",
+      "en": "system",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Starts with false friend С (/s/).",
+      "example": { "plain": "Это новая система.", "stressed": "Э́то но́вая систе́ма.", "en": "This is a new system." }
+    },
+    {
+      "id": "w01-v019",
+      "plain": "метод",
+      "stressed": "ме́тод",
+      "en": "method",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "science", "cognate"],
+      "notes": "Final д often devoices toward /t/.",
+      "example": { "plain": "Это важный метод.", "stressed": "Э́то ва́жный ме́тод.", "en": "This is an important method." }
+    },
+    {
+      "id": "w01-v020",
+      "plain": "проект",
+      "stressed": "прое́кт",
+      "en": "project",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Stress sits on -е-.",
+      "example": { "plain": "Вот мой проект.", "stressed": "Вот мой прое́кт.", "en": "Here is my project." }
+    },
+    {
+      "id": "w01-v021",
+      "plain": "информация",
+      "stressed": "информа́ция",
+      "en": "information",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Feminine noun ending in -ия.",
+      "example": { "plain": "Где информация?", "stressed": "Где информа́ция?", "en": "Where is the information?" }
+    },
+    {
+      "id": "w01-v022",
+      "plain": "температура",
+      "stressed": "температу́ра",
+      "en": "temperature",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["science", "health", "cognate"],
+      "notes": "Stress falls on -ту-.",
+      "example": { "plain": "Какая температура?", "stressed": "Кака́я температу́ра?", "en": "What is the temperature?" }
+    },
+    {
+      "id": "w01-v023",
+      "plain": "адрес",
+      "stressed": "а́дрес",
+      "en": "address",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["survival", "cognate"],
+      "notes": "Stress on the first syllable.",
+      "example": { "plain": "Вот адрес.", "stressed": "Вот а́дрес.", "en": "Here is the address." }
+    },
+    {
+      "id": "w01-v024",
+      "plain": "аудитория",
+      "stressed": "аудито́рия",
+      "en": "lecture hall / classroom",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Common on university schedules.",
+      "example": { "plain": "Где аудитория?", "stressed": "Где аудито́рия?", "en": "Where is the lecture hall?" }
+    },
+    {
+      "id": "w01-v025",
+      "plain": "экзамен",
+      "stressed": "экза́мен",
+      "en": "exam",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "The letter э always makes an open /e/ sound.",
+      "example": { "plain": "Завтра экзамен.", "stressed": "За́втра экза́мен.", "en": "Tomorrow is the exam." }
+    },
+    {
+      "id": "w01-v026",
+      "plain": "работа",
+      "stressed": "рабо́та",
+      "en": "work / paper / job",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "survival"],
+      "notes": "Also means an academic paper or assignment.",
+      "example": { "plain": "Это моя работа.", "stressed": "Э́то моя́ рабо́та.", "en": "This is my work." }
+    },
+    {
+      "id": "w01-v027",
+      "plain": "вопрос",
+      "stressed": "вопро́с",
+      "en": "question",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "survival"],
+      "notes": "Essential classroom word.",
+      "example": { "plain": "У меня вопрос.", "stressed": "У меня́ вопро́с.", "en": "I have a question." }
+    },
+    {
+      "id": "w01-v028",
+      "plain": "ответ",
+      "stressed": "отве́т",
+      "en": "answer",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "survival"],
+      "notes": "Unstressed о reduces toward 'а'.",
+      "example": { "plain": "Вот ответ.", "stressed": "Вот отве́т.", "en": "Here is the answer." }
+    },
+    {
+      "id": "w01-v029",
+      "plain": "слово",
+      "stressed": "сло́во",
+      "en": "word",
+      "pos": "noun",
+      "gender": "n",
+      "aspect": null,
+      "tags": ["academic"],
+      "notes": "Ends in -о, so it is neuter.",
+      "example": { "plain": "Что это слово?", "stressed": "Что э́то сло́во?", "en": "What is this word?" }
+    },
+    {
+      "id": "w01-v030",
+      "plain": "текст",
+      "stressed": "текст",
+      "en": "text",
+      "pos": "noun",
+      "gender": "m",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Single-syllable word, so no stress mark is needed.",
+      "example": { "plain": "Это короткий текст.", "stressed": "Э́то коро́ткий текст.", "en": "This is a short text." }
+    },
+    {
+      "id": "w01-v031",
+      "plain": "группа",
+      "stressed": "гру́ппа",
+      "en": "group / class cohort",
+      "pos": "noun",
+      "gender": "f",
+      "aspect": null,
+      "tags": ["academic", "cognate"],
+      "notes": "Double п is held slightly or pronounced cleanly as /p/.",
+      "example": { "plain": "Это наша группа.", "stressed": "Э́то на́ша гру́ппа.", "en": "This is our group." }
+    },
+    {
+      "id": "w01-v032",
+      "plain": "привет",
+      "stressed": "приве́т",
+      "en": "hi / hello (informal)",
+      "pos": "interj",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival"],
+      "notes": "Use with classmates and friends.",
+      "example": { "plain": "Привет! Как дела?", "stressed": "Приве́т! Как дела́?", "en": "Hi! How are things?" }
+    },
+    {
+      "id": "w01-v033",
+      "plain": "здравствуйте",
+      "stressed": "здра́вствуйте",
+      "en": "hello (formal)",
+      "pos": "interj",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival", "academic"],
+      "notes": "Use with professors and staff; the first в is silent.",
+      "example": { "plain": "Здравствуйте, профессор!", "stressed": "Здра́вствуйте, профе́ссор!", "en": "Hello, professor!" }
+    },
+    {
+      "id": "w01-v034",
+      "plain": "спасибо",
+      "stressed": "спаси́бо",
+      "en": "thank you",
+      "pos": "interj",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival"],
+      "notes": "Unstressed final о sounds slightly like 'а'.",
+      "example": { "plain": "Спасибо за ответ.", "stressed": "Спаси́бо за отве́т.", "en": "Thank you for the answer." }
+    },
+    {
+      "id": "w01-v035",
+      "plain": "пожалуйста",
+      "stressed": "пожа́луйста",
+      "en": "please / you are welcome",
+      "pos": "interj",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival"],
+      "notes": "Works both for asking politely and responding to thanks.",
+      "example": { "plain": "Повторите, пожалуйста.", "stressed": "Повтори́те, пожа́луйста.", "en": "Please repeat that." }
+    },
+    {
+      "id": "w01-v036",
+      "plain": "извините",
+      "stressed": "извини́те",
+      "en": "excuse me / sorry (formal)",
+      "pos": "interj",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival", "academic"],
+      "notes": "Polite opener before asking a question.",
+      "example": { "plain": "Извините, где библиотека?", "stressed": "Извини́те, где библиоте́ка?", "en": "Excuse me, where is the library?" }
+    },
+    {
+      "id": "w01-v037",
+      "plain": "повторите",
+      "stressed": "повтори́те",
+      "en": "repeat (formal)",
+      "pos": "verb",
+      "gender": null,
+      "aspect": "pf",
+      "tags": ["survival", "academic"],
+      "notes": "Imperative form used in class.",
+      "example": { "plain": "Повторите, пожалуйста.", "stressed": "Повтори́те, пожа́луйста.", "en": "Please repeat." }
+    },
+    {
+      "id": "w01-v038",
+      "plain": "хорошо",
+      "stressed": "хорошо́",
+      "en": "good / well / okay",
+      "pos": "adv",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival"],
+      "notes": "Classic vowel reduction example: sounds like 'kha-ra-SHO'.",
+      "example": { "plain": "Хорошо, спасибо.", "stressed": "Хорошо́, спаси́бо.", "en": "Good, thank you." }
+    },
+    {
+      "id": "w01-v039",
+      "plain": "понятно",
+      "stressed": "поня́тно",
+      "en": "clear / understood",
+      "pos": "adv",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival", "academic"],
+      "notes": "Say 'понятно' when you follow an explanation.",
+      "example": { "plain": "Да, понятно.", "stressed": "Да, поня́тно.", "en": "Yes, understood." }
+    },
+    {
+      "id": "w01-v040",
+      "plain": "можно",
+      "stressed": "мо́жно",
+      "en": "may I / it is allowed",
+      "pos": "adv",
+      "gender": null,
+      "aspect": null,
+      "tags": ["survival", "academic"],
+      "notes": "Use with a question to ask permission.",
+      "example": { "plain": "Можно вопрос?", "stressed": "Мо́жно вопро́с?", "en": "May I ask a question?" }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "w01-p001",
+      "grammarFocus": "intro_statement",
+      "promptEn": "This is a university.",
+      "template": "{intro} {noun}.",
+      "slots": [
+        { "key": "intro", "correct": "Э́то", "options": ["Э́то", "Где", "Кто"] },
+        { "key": "noun", "correct": "университе́т", "options": ["университе́т", "библиоте́ка", "кни́га"] }
+      ],
+      "explanation": "Use Э́то ('This is') directly before a nominative noun. Russian has no present-tense 'is'."
+    },
+    {
+      "id": "w01-p002",
+      "grammarFocus": "polite_question",
+      "promptEn": "Excuse me, where is the library?",
+      "template": "{opener}, {qword} библиоте́ка?",
+      "slots": [
+        { "key": "opener", "correct": "Извини́те", "options": ["Извини́те", "Спаси́бо", "Поня́тно"] },
+        { "key": "qword", "correct": "где", "options": ["где", "кто", "что"] }
+      ],
+      "explanation": "Извини́те is the polite opener for strangers and staff; где asks 'where'."
+    },
+    {
+      "id": "w01-p003",
+      "grammarFocus": "classroom_request",
+      "promptEn": "Repeat, please.",
+      "template": "{verb}, {polite}.",
+      "slots": [
+        { "key": "verb", "correct": "Повтори́те", "options": ["Повтори́те", "Хорошо́", "Мо́жно"] },
+        { "key": "polite", "correct": "пожа́луйста", "options": ["пожа́луйста", "приве́т", "спаси́бо"] }
+      ],
+      "explanation": "Pairing an imperative verb with пожа́луйста makes classroom requests natural and polite."
+    }
+  ],
+  "readings": [
+    {
+      "id": "w01-r001",
+      "title": "На факульте́те (At the faculty)",
+      "level": "A1",
+      "audioText": "Здравствуйте! Это университет. Вот наш факультет и библиотека. Где аудитория? Вот аудитория. Спасибо, понятно!",
+      "tokens": [
+        { "text": "Здра́вствуйте", "plain": "здравствуйте", "en": "hello (formal)", "pos": "interj", "note": "Used with professors and staff" },
+        { "text": "!", "isPunct": true },
+        { "text": "Э́то", "plain": "это", "en": "this is", "pos": "pron", "note": "No verb 'is' needed" },
+        { "text": "университе́т", "plain": "университет", "en": "university", "pos": "noun", "note": "Masculine" },
+        { "text": ".", "isPunct": true },
+        { "text": "Вот", "plain": "вот", "en": "here is", "pos": "part", "note": "Points to something nearby" },
+        { "text": "наш", "plain": "наш", "en": "our", "pos": "pron", "note": "Masculine form" },
+        { "text": "факульте́т", "plain": "факультет", "en": "faculty", "pos": "noun", "note": "Masculine" },
+        { "text": "и", "plain": "и", "en": "and", "pos": "conj", "note": "Connects words" },
+        { "text": "библиоте́ка", "plain": "библиотека", "en": "library", "pos": "noun", "note": "Feminine" },
+        { "text": ".", "isPunct": true },
+        { "text": "Где", "plain": "где", "en": "where", "pos": "adv", "note": "Location question" },
+        { "text": "аудито́рия", "plain": "аудитория", "en": "lecture hall", "pos": "noun", "note": "Feminine" },
+        { "text": "?", "isPunct": true },
+        { "text": "Вот", "plain": "вот", "en": "here is", "pos": "part", "note": "Points to something" },
+        { "text": "аудито́рия", "plain": "аудитория", "en": "lecture hall", "pos": "noun", "note": "Feminine" },
+        { "text": ".", "isPunct": true },
+        { "text": "Спаси́бо", "plain": "спасибо", "en": "thank you", "pos": "interj", "note": "Polite thanks" },
+        { "text": ",", "isPunct": true },
+        { "text": "поня́тно", "plain": "понятно", "en": "understood / clear", "pos": "adv", "note": "Common confirmation" },
+        { "text": "!", "isPunct": true }
+      ]
+    },
+    {
+      "id": "w01-r002",
+      "title": "Диало́г в лаборато́рии (Dialogue in the lab)",
+      "level": "A1",
+      "audioText": "Привет! Это лаборатория. Вот анализ и результат. Можно вопрос? Да, пожалуйста. Повторите слово, пожалуйста. Хорошо, понятно.",
+      "tokens": [
+        { "text": "Приве́т", "plain": "привет", "en": "hi (informal)", "pos": "interj", "note": "Used with peers" },
+        { "text": "!", "isPunct": true },
+        { "text": "Э́то", "plain": "это", "en": "this is", "pos": "pron", "note": "Introduces a noun" },
+        { "text": "лаборато́рия", "plain": "лаборатория", "en": "laboratory", "pos": "noun", "note": "Feminine" },
+        { "text": ".", "isPunct": true },
+        { "text": "Вот", "plain": "вот", "en": "here is", "pos": "part", "note": "Pointing word" },
+        { "text": "ана́лиз", "plain": "анализ", "en": "analysis", "pos": "noun", "note": "Masculine" },
+        { "text": "и", "plain": "и", "en": "and", "pos": "conj", "note": "Conjunction" },
+        { "text": "результа́т", "plain": "результат", "en": "result", "pos": "noun", "note": "Masculine" },
+        { "text": ".", "isPunct": true },
+        { "text": "Мо́жно", "plain": "можно", "en": "may I", "pos": "adv", "note": "Asks permission" },
+        { "text": "вопро́с", "plain": "вопрос", "en": "question", "pos": "noun", "note": "Masculine" },
+        { "text": "?", "isPunct": true },
+        { "text": "Да", "plain": "да", "en": "yes", "pos": "part", "note": "Affirmative" },
+        { "text": ",", "isPunct": true },
+        { "text": "пожа́луйста", "plain": "пожалуйста", "en": "please / go ahead", "pos": "interj", "note": "Polite response" },
+        { "text": ".", "isPunct": true },
+        { "text": "Повтори́те", "plain": "повторите", "en": "repeat", "pos": "verb", "note": "Formal imperative" },
+        { "text": "сло́во", "plain": "слово", "en": "word", "pos": "noun", "note": "Neuter" },
+        { "text": ",", "isPunct": true },
+        { "text": "пожа́луйста", "plain": "пожалуйста", "en": "please", "pos": "interj", "note": "Softens the request" },
+        { "text": ".", "isPunct": true },
+        { "text": "Хорошо́", "plain": "хорошо", "en": "okay / good", "pos": "adv", "note": "Vowel reduction: kha-ra-SHO" },
+        { "text": ",", "isPunct": true },
+        { "text": "поня́тно", "plain": "понятно", "en": "understood", "pos": "adv", "note": "Confirms comprehension" },
+        { "text": ".", "isPunct": true }
+      ]
+    }
+  ]
+}

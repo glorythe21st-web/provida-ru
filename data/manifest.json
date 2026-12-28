@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "curriculumId": "provida-ru-12w",
+  "title": "Provida: Russian for Academics (Zero to A1/A2)",
+  "updatedAt": "2026-12-28T12:00:00Z",
+  "weeks": [
+    {
+      "week": 1,
+      "file": "./data/week-01.json",
+      "month": 1,
+      "title": "Cyrillic & Stress Rules",
+      "milestone": "Decode any stressed word without transliteration.",
+      "modules": ["cyrillic", "vocab", "patterns", "readings"],
+      "cardCount": 40
+    },
+    {
+      "week": 2,
+      "file": "./data/week-02.json",
+      "month": 1,
+      "title": "Pronouns, Gender & Essentials",
+      "milestone": "Give a 4-sentence introduction about who you are and what you study.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 80
+    },
+    {
+      "week": 3,
+      "file": "./data/week-03.json",
+      "month": 1,
+      "title": "Present Tense Verbs & Prepositional Case",
+      "milestone": "Say where you live, study, and what subjects you are taking.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    },
+    {
+      "week": 4,
+      "file": "./data/week-04.json",
+      "month": 1,
+      "title": "Accusative Case & Daily Schedule",
+      "milestone": "Describe your full daily study routine and read simple timetables.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    },
+    {
+      "week": 5,
+      "file": "./data/week-05.json",
+      "month": 2,
+      "title": "Genitive Case & Quantities",
+      "milestone": "Ask for things you need and talk about quantities, schedules, and dates.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    },
+    {
+      "week": 6,
+      "file": "./data/week-06.json",
+      "month": 2,
+      "title": "Past Tense & Verb Aspects Intro",
+      "milestone": "Summarize what you studied yesterday vs. what you finished today.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 50
+    },
+    {
+      "week": 7,
+      "file": "./data/week-07.json",
+      "month": 2,
+      "title": "Dative & Instrumental Cases",
+      "milestone": "Express obligations, ask permission politely, and explain who you work with.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    },
+    {
+      "week": 8,
+      "file": "./data/week-08.json",
+      "month": 2,
+      "title": "Adjectives, Comparisons & Future Tense",
+      "milestone": "Write and read short academic messages and compare two options.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    },
+    {
+      "week": 9,
+      "file": "./data/week-09.json",
+      "month": 3,
+      "title": "Verbs of Motion & Directions",
+      "milestone": "Ask for and follow directions around a university campus or city.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    },
+    {
+      "week": 10,
+      "file": "./data/week-10.json",
+      "month": 3,
+      "title": "Complex Sentences & Connectors",
+      "milestone": "Explain why you are doing something and give brief opinions.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 50
+    },
+    {
+      "week": 11,
+      "file": "./data/week-11.json",
+      "month": 3,
+      "title": "Academic & Domain Vocabulary",
+      "milestone": "Follow the main idea of short academic explanations and instructions.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 80
+    },
+    {
+      "week": 12,
+      "file": "./data/week-12.json",
+      "month": 3,
+      "title": "Review, Consolidation & Live Simulation",
+      "milestone": "Hold a basic 5 to 10 minute conversation and read short adapted texts.",
+      "modules": ["vocab", "patterns", "readings"],
+      "cardCount": 60
+    }
+  ]
+}
