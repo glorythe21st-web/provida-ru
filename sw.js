@@ -1,4 +1,4 @@
-const CACHE_VERSION = "v1.0.2";
+const CACHE_VERSION = "v1.1.0";
 const SHELL_CACHE = `provida-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `provida-data-${CACHE_VERSION}`;
 
@@ -14,6 +14,7 @@ const APP_SHELL_URLS = [
   "./css/components.css",
   "./js/app.js",
   "./js/config.js",
+  "./js/auth.js",
   "./js/state.js",
   "./js/srs.js",
   "./js/audio.js",
