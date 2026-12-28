@@ -1,5 +1,6 @@
 import { loadManifest, loadWeek } from "./loader.js";
 import { loadState, saveState } from "./state.js";
+import { createLocalCode, findLocalAccount, saveLocalAccount } from "./auth.js";
 import { renderHome } from "./views/home.js";
 import { renderDashboard } from "./views/dashboard.js";
 import { renderCyrillic } from "./views/cyrillic.js";
@@ -16,6 +17,24 @@ const themeBtn = document.getElementById("theme-toggle-btn");
 const updateBanner = document.getElementById("update-banner");
 const refreshBtn = document.getElementById("refresh-app-btn");
 const navEl = document.querySelector(".app-nav");
+const accountBtn = document.getElementById("account-btn");
+const authDialog = document.getElementById("auth-dialog");
+const authCloseBtn = document.getElementById("auth-close-btn");
+const authSignupModeBtn = document.getElementById("auth-signup-mode");
+const authLoginModeBtn = document.getElementById("auth-login-mode");
+const authNameField = document.getElementById("auth-name-field");
+const authNameInput = document.getElementById("auth-name");
+const authEmailInput = document.getElementById("auth-email");
+const authCodeInput = document.getElementById("auth-code");
+const authSendForm = document.getElementById("auth-send-form");
+const authVerifyForm = document.getElementById("auth-verify-form");
+const authFormPanel = document.getElementById("auth-form-panel");
+const authSessionPanel = document.getElementById("auth-session-panel");
+const authSessionLabel = document.getElementById("auth-session-label");
+const authStatus = document.getElementById("auth-status");
+const authSendBtn = document.getElementById("auth-send-btn");
+const authResendBtn = document.getElementById("auth-resend-btn");
+const authSignoutBtn = document.getElementById("auth-signout-btn");
 
 const views = {
   home: renderHome,
@@ -32,6 +51,12 @@ let manifest = null;
 let weekData = null;
 let activeWeek = 1;
 let activeView = "home";
+let authMode = "signup";
+let currentLocalAccount = null;
+let pendingAuthCode = null;
+let pendingAuthEmail = "";
+let pendingAuthMode = null;
+let pendingAuthAttempts = 0;
 
 function hasCyrillic(data) {
   return Array.isArray(data?.cyrillic) && data.cyrillic.length > 0;
@@ -68,6 +93,118 @@ function updateNav() {
     }
     btn.classList.toggle("active", btn.dataset.view === activeView);
   });
+}
+
+function setAuthMode(mode) {
+  authMode = mode;
+  pendingAuthCode = null;
+  pendingAuthEmail = "";
+  pendingAuthMode = null;
+  pendingAuthAttempts = 0;
+  const isSignup = mode === "signup";
+  authNameField.classList.toggle("hidden", !isSignup);
+  authNameInput.required = isSignup;
+  if (!isSignup) authNameInput.value = "";
+  authSignupModeBtn.classList.toggle("btn-primary", isSignup);
+  authSignupModeBtn.setAttribute("aria-pressed", String(isSignup));
+  authLoginModeBtn.classList.toggle("btn-primary", !isSignup);
+  authLoginModeBtn.setAttribute("aria-pressed", String(!isSignup));
+  authSendBtn.textContent = "Generate local code";
+  authVerifyForm.classList.add("hidden");
+  authSendForm.classList.remove("hidden");
+  authCodeInput.value = "";
+  authStatus.textContent = "";
+}
+
+function showSignedInUser(user) {
+  authSessionLabel.textContent = `Signed in locally as ${user.firstName} (${user.email}).`;
+  authFormPanel.classList.add("hidden");
+  authSessionPanel.classList.remove("hidden");
+  accountBtn.textContent = "Account";
+  authStatus.textContent = "This local profile does not verify email ownership or protect access from other users of this browser.";
+}
+
+function showAuthForms() {
+  authSessionPanel.classList.add("hidden");
+  authFormPanel.classList.remove("hidden");
+  accountBtn.textContent = "Create local profile / Sign in";
+}
+
+function openAuthDialog() {
+  authDialog.showModal();
+  if (currentLocalAccount) {
+    showSignedInUser(currentLocalAccount);
+    return;
+  }
+  showAuthForms();
+  setAuthMode("signup");
+  authStatus.textContent = "Local profiles are stored only in this browser. The code is not emailed and does not verify your address.";
+}
+
+function generateAuthCode() {
+  const email = authEmailInput.value.trim();
+  const firstName = authNameInput.value.trim();
+  if (!authEmailInput.checkValidity() || (authMode === "signup" && !firstName)) {
+    authStatus.textContent = "Enter a valid email address and the required first name.";
+    return;
+  }
+
+  try {
+    pendingAuthCode = createLocalCode();
+    pendingAuthEmail = email.toLowerCase();
+    pendingAuthMode = authMode;
+    pendingAuthAttempts = 0;
+    authSendForm.classList.add("hidden");
+    authVerifyForm.classList.remove("hidden");
+    authStatus.textContent = `Local code: ${pendingAuthCode}. It was not emailed and does not verify email ownership.`;
+    authCodeInput.focus();
+  } catch (error) {
+    authStatus.textContent = `Could not generate a local code: ${error.message}`;
+  }
+}
+
+function verifyAuthCode(event) {
+  event.preventDefault();
+  const email = authEmailInput.value.trim();
+  const token = authCodeInput.value.trim();
+  if (!/^\d{6}$/.test(token)) {
+    authStatus.textContent = "Enter the six-digit local code shown in the message.";
+    authCodeInput.focus();
+    return;
+  }
+
+  try {
+    if (!pendingAuthCode || !pendingAuthEmail || !pendingAuthMode) {
+      throw new Error("Generate a new local code before confirming.");
+    }
+    if (email.toLowerCase() !== pendingAuthEmail) {
+      throw new Error("The email changed. Generate a new local code.");
+    }
+    if (token !== pendingAuthCode) {
+      pendingAuthAttempts += 1;
+      if (pendingAuthAttempts >= 5) {
+        setAuthMode(authMode);
+        authStatus.textContent = "Too many incorrect attempts. Generate a new local code.";
+      } else {
+        authStatus.textContent = `Incorrect code. ${5 - pendingAuthAttempts} attempts remain.`;
+      }
+      return;
+    }
+
+    const account =
+      pendingAuthMode === "signup"
+        ? saveLocalAccount(authNameInput.value, pendingAuthEmail)
+        : findLocalAccount(pendingAuthEmail);
+    if (!account) {
+      throw new Error("No local profile exists for this email. Create one first.");
+    }
+
+    pendingAuthCode = null;
+    currentLocalAccount = account;
+    showSignedInUser(account);
+  } catch (error) {
+    authStatus.textContent = `Could not confirm the local code: ${error.message}`;
+  }
 }
 
 function navigate(viewName) {
@@ -135,6 +272,23 @@ function registerServiceWorker() {
 
 async function init() {
   applyTheme(state.settings?.theme || "dark");
+
+  accountBtn.addEventListener("click", openAuthDialog);
+  authCloseBtn.addEventListener("click", () => authDialog.close());
+  authSignupModeBtn.addEventListener("click", () => setAuthMode("signup"));
+  authLoginModeBtn.addEventListener("click", () => setAuthMode("login"));
+  authSendForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    generateAuthCode();
+  });
+  authVerifyForm.addEventListener("submit", verifyAuthCode);
+  authResendBtn.addEventListener("click", generateAuthCode);
+  authSignoutBtn.addEventListener("click", () => {
+    currentLocalAccount = null;
+    showAuthForms();
+    setAuthMode("signup");
+    authStatus.textContent = "You have signed out of this local profile.";
+  });
 
   document.querySelectorAll(".nav-btn").forEach((btn) => {
     btn.addEventListener("click", () => {

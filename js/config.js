@@ -1,7 +1,8 @@
 export const APP_CONFIG = {
   name: "Provida",
-  version: "1.0.0",
+  version: "1.1.0",
   storageKey: "provida_state_v1",
+  accountStorageKey: "provida_accounts_v1",
   schemaVersion: 1,
   manifestPath: "./data/manifest.json",
   defaultSettings: {

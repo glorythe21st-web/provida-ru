@@ -27,6 +27,7 @@
         </div>
       </div>
       <div class="header-actions">
+        <button id="account-btn" class="btn btn-sm btn-primary">Create local profile / Sign in</button>
         <button id="stress-toggle-btn" class="btn btn-sm btn-ghost" title="Toggle stress marks">
           Stress: ON
         </button>
@@ -37,6 +38,46 @@
       </div>
     </div>
   </header>
+
+  <dialog id="auth-dialog" class="auth-dialog" aria-labelledby="auth-title">
+    <section class="modal-card auth-card">
+      <button id="auth-close-btn" class="btn btn-sm btn-ghost auth-close" type="button" aria-label="Close">×</button>
+      <h2 id="auth-title" class="card-title">Create local profile or sign in</h2>
+      <p class="muted small">Profiles are stored only in this browser. The local code is not emailed and does not verify email ownership.</p>
+      <div id="auth-form-panel">
+        <div class="auth-mode row" role="group" aria-label="Account action">
+          <button id="auth-signup-mode" class="btn btn-sm btn-primary" type="button" aria-pressed="true">Create account</button>
+          <button id="auth-login-mode" class="btn btn-sm" type="button" aria-pressed="false">Sign in</button>
+        </div>
+        <form id="auth-send-form">
+          <label id="auth-name-field" class="auth-field">
+            First name
+            <input id="auth-name" name="firstName" type="text" autocomplete="given-name" maxlength="80" required />
+          </label>
+          <label class="auth-field">
+            Email address
+            <input id="auth-email" name="email" type="email" autocomplete="email" required />
+          </label>
+          <button id="auth-send-btn" class="btn btn-primary auth-submit" type="submit">Generate local code</button>
+        </form>
+        <form id="auth-verify-form" class="hidden">
+          <label class="auth-field">
+            Local confirmation code
+            <input id="auth-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required />
+          </label>
+          <div class="row">
+            <button id="auth-verify-btn" class="btn btn-primary" type="submit">Confirm local code</button>
+            <button id="auth-resend-btn" class="btn" type="button">Resend code</button>
+          </div>
+        </form>
+      </div>
+      <div id="auth-session-panel" class="hidden">
+        <p id="auth-session-label" class="muted"></p>
+        <button id="auth-signout-btn" class="btn" type="button">Sign out</button>
+      </div>
+      <p id="auth-status" class="auth-status muted small" role="status" aria-live="polite"></p>
+    </section>
+  </dialog>
 
   <main id="app-view" class="app-main" aria-live="polite">
     <p class="muted">Loading Provida...</p>
